@@ -11,9 +11,8 @@ function Index() {
             </Header>
 
             <Layout style={{ height: '100vh' }}>
-                <Sider style={{ borderRight: 'solid 1px black' }}>
+                <Sider style={{ borderRight: 'solid 1px black', backgroundColor: 'white', paddingTop: '1rem' }}>
                     <Menu
-                        theme='dark'
                         mode="inline"
                         defaultSelectedKeys={['1']}
                         items={[
@@ -37,13 +36,13 @@ function Index() {
                         <h1 className="text-3xl font-bold mb-4 text-gray-800">Content</h1>
 
                         <p className="text-gray-600">
-                            Besok 11 RPL Demo bareng kak Mala
+                            Kontennnnnn
                         </p>
                     </div>
                 </Content>
             </Layout>
 
-            <Footer className="text-center text-gray-400 py-4 shadow-2xl" style={{ backgroundColor: 'pink' }}>
+            <Footer className="text-center text-gray-400 py-4 shadow-2xl border-t border-black">
                 Footer
             </Footer>
         </Layout>
